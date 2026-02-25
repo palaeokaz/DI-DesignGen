@@ -1,0 +1,762 @@
+═══════════════════════════════════════════════════════════════════════════════
+DRAGON TRAIT GENERATOR - DESIGN RULES REFERENCE
+═══════════════════════════════════════════════════════════════════════════════
+
+PROJECT OBJECTIVE:
+Create a random dragon trait generator that produces element-appropriate dragon 
+designs following the "Recognition Rule" - dragons must visually represent their 
+elemental affinity through their physical traits.
+
+═══════════════════════════════════════════════════════════════════════════════
+ELEMENTS:
+═══════════════════════════════════════════════════════════════════════════════
+- Fire
+- Electricity  
+- Ice
+- Earth
+- Wind
+- Water
+
+═══════════════════════════════════════════════════════════════════════════════
+TRAIT CATEGORIES:
+═══════════════════════════════════════════════════════════════════════════════
+
+PRIMARY TRAITS (most visually defining):
+  - Color Theme (MANDATORY - must always be Strong for element)
+  - Horns
+  - Frills (or Spurs if no frills present)
+
+SECONDARY TRAITS:
+  - Build
+  - Plates
+
+TERTIARY TRAITS:
+  - Spurs
+  - Height
+
+MINOR TRAITS:
+  - Texture
+  - Tongue Shape
+
+SPECIAL TRAITS (optional, element-specific):
+  - Whiskers
+  - Tusks
+  - Barbels
+  - Webbed Paws
+  - Fishscale Plates (Water only)
+  - Cragged Horns (Ice/Earth only)
+
+═══════════════════════════════════════════════════════════════════════════════
+TRAIT STRENGTH SYSTEM:
+═══════════════════════════════════════════════════════════════════════════════
+
+STRONG TRAITS:
+  Definition: Traits that perfectly embody the given element
+  Example: Curved horns on Fire dragons, fin frills on Water dragons
+  Usage: Ideal to use primarily or exclusively from this list
+  Lore: Indicates pure elemental lineage
+
+WEAK TRAITS:
+  Definition: Generic traits that don't strengthen or weaken elemental presentation
+  Usage: Can be used sparingly without suggesting impurity
+  Lore: Neutral; neither adds to nor detracts from elemental identity
+
+NEGATIVE TRAITS:
+  Definition: Traits strongly associated with OTHER or OPPOSITE elements
+  Example: Fur frills are Strong for Fire but Negative for Water
+  Usage: Must be used VERY sparingly, only with majority Strong traits
+  Lore: Suggests mixed/impure lineage or recent crossbreeding
+  Exception: May be deliberately cultivated as Clan traits but considered undesirable
+
+NON-PERMITTED TRAITS:
+  Definition: Traits that cannot exist on certain elements at all
+  Usage: Cannot be used; will be excluded from generator for that element
+
+═══════════════════════════════════════════════════════════════════════════════
+RECOGNITION RULE - VALIDATION REQUIREMENTS:
+═══════════════════════════════════════════════════════════════════════════════
+
+The majority of a dragon's traits must be STRONG for their element.
+
+MINIMUM STRONG TRAIT REQUIREMENTS:
+
+PRIMARY TRAITS: 2 out of 3 required
+  - Color Theme (MANDATORY Strong)
+  - Horns (Strong recommended)
+  - Frills OR Spurs if no frills (Strong recommended)
+
+SECONDARY TRAITS: 1 out of 2 required
+  - Build
+  - Plates
+  Exception: May be 0/2 if Primary is 3/3
+
+TERTIARY TRAITS: 1 out of 2 required
+  - Spurs
+  - Height
+  Exception: May be 0/2 if Primary is 3/3 OR Secondary is 2/2
+
+MINOR TRAITS: 2 out of 2 required
+  - Texture
+  - Tongue Shape
+  Exception: May be 1/2 if Primary is 3/3 OR Secondary is 2/2 OR Tertiary is 2/2
+
+SPECIAL TRAITS: 0 out of 1 (optional)
+  - If element has no Strong Special Trait available, counts as Strong automatically
+  - DO NOT use Negative Special Traits unless Primary 3/3 OR Secondary 2/2
+
+GENERAL RULES:
+  - Excess Weak traits weakens elemental presentation (avoid)
+  - Excess Negative traits makes design ineligible (strong lineages have few/none)
+  - The stronger your Primary/Secondary scores, the more flexibility with Minor traits
+
+
+═══════════════════════════════════════════════════════════════════════════════
+═══════════════════════════════════════════════════════════════════════════════
+                            ELEMENT-SPECIFIC TRAITS
+═══════════════════════════════════════════════════════════════════════════════
+═══════════════════════════════════════════════════════════════════════════════
+
+
+█████████████████████████████████████████████████████████████████████████████
+FIRE DRAGONS
+█████████████████████████████████████████████████████████████████████████████
+
+STRONG TRAITS
+─────────────────────────────────────────────────────────────────────────────
+Horns:
+  • Curved horns
+  • Thorned horns
+  • Branched horns
+  • Layered horns
+
+Frills:
+  • Mimicry frill
+  • Fur frill
+  • Solid frill
+
+Spurs:
+  • Horn-matching spur
+  • Spike spur
+
+Texture:
+  • Semi-smooth
+  • Semi-rough
+
+Tongue:
+  • Sporked tongue
+
+Plates:
+  • Thin plates (no segments)
+  • Thin plates (few segments)
+  • Thin plates (full segments)
+  • Medium plates (full segments)
+
+Build:
+  • Sleek build
+  • Average build
+  • Athletic build
+  • Average height
+
+WEAK TRAITS
+─────────────────────────────────────────────────────────────────────────────
+Horns:
+  • Ringed horns
+  • Jagged horns
+
+Frills:
+  • Fin frill
+
+Spurs:
+  • No spurs
+
+Plates:
+  • Thick plates
+  • Body plates (full-segment)
+  • Plated horns
+
+Texture:
+  • Smooth texture
+  • Rough texture
+
+Build:
+  • Below average height
+  • Above average height
+  • Strong build
+
+NEGATIVE TRAITS
+─────────────────────────────────────────────────────────────────────────────
+Horns:
+  • Straight horns
+  • Angled horns
+  • Antler horns
+
+Frills:
+  • Feather frill
+  • Sail frill
+  • Bristle frill
+  • No frills
+
+Spurs:
+  • Blade spur
+
+Tongue:
+  • Forked tongue
+  • Round tongue
+  • Sharp tongue
+  • Diamond tongue
+
+Special Traits:
+  • Whiskers
+  • Tusks
+  • Barbels
+
+NON-PERMITTED TRAITS
+─────────────────────────────────────────────────────────────────────────────
+  • Mimicry spur
+  • Fishscale plates
+  • Cragged horns
+  • Webbed paws
+
+
+█████████████████████████████████████████████████████████████████████████████
+ELECTRICITY DRAGONS
+█████████████████████████████████████████████████████████████████████████████
+
+STRONG TRAITS
+─────────────────────────────────────────────────────────────────────────────
+Horns:
+  • Jagged horns
+  • Angled horns
+  • Branched horns
+  • Layered horns
+
+Frills:
+  • No frills
+  • Solid frill
+  • Mimicry frill
+  • Fin frill
+
+Spurs:
+  • Horn-matching spur
+  • Spike spur
+  • Blade spur
+  • Mimicry spur
+
+Texture:
+  • Semi-smooth texture
+  • Semi-rough texture
+
+Tongue:
+  • Forked tongue
+
+Plates:
+  • Thin plates (few segments)
+  • Thin plates (full segments)
+  • Medium plates (full segments)
+  • Thick plates (full segments)
+  • Body plates
+  • Plated horns
+
+Build:
+  • Average build
+  • Athletic build
+  • Strong build
+  • Above-average height
+  • Average height
+
+WEAK TRAITS
+─────────────────────────────────────────────────────────────────────────────
+Horns:
+  • Straight horns
+  • Thorned horns
+  • Ringed horns
+
+Plates:
+  • Thin plates (no segments)
+
+Texture:
+  • Smooth texture
+  • Rough texture
+
+Build:
+  • Sleek build
+  • Below average height
+
+NEGATIVE TRAITS
+─────────────────────────────────────────────────────────────────────────────
+Horns:
+  • Curved horns
+  • Antler horns
+
+Frills:
+  • Fur frill
+  • Feather frill
+  • Sail frill
+  • Bristle frill
+
+Spurs:
+  • No spurs
+
+Tongue:
+  • Sporked tongue
+  • Round tongue
+  • Sharp tongue
+  • Diamond tongue
+
+Special Traits:
+  • Tusks
+  • Whiskers
+  • Barbels
+
+NON-PERMITTED TRAITS
+─────────────────────────────────────────────────────────────────────────────
+  • Fishscale plates
+  • Cragged horns
+  • Webbed paws
+
+
+█████████████████████████████████████████████████████████████████████████████
+ICE DRAGONS
+█████████████████████████████████████████████████████████████████████████████
+
+STRONG TRAITS
+─────────────────────────────────────────────────────────────────────────────
+Horns:
+  • Straight horns
+  • Thorned horns
+  • Branched horns
+  • Angled horns
+  • Cragged horns
+
+Frills:
+  • No frills
+  • Bristle frill
+  • Sail frill
+  • Mimicry frill
+
+Spurs:
+  • Horn-matching spur
+  • Mimicry spur
+  • Blade spur
+
+Texture:
+  • Smooth texture
+
+Tongue:
+  • Sharp tongue
+  • Diamond tongue
+
+Plates:
+  • Thin plates (no segments)
+  • Thin plates (few segments)
+
+Build:
+  • Sleek build
+  • Average build
+  • Below-average height
+
+WEAK TRAITS
+─────────────────────────────────────────────────────────────────────────────
+Horns:
+  • Jagged horns
+  • Curved horns
+
+Frills:
+  • Fur frill
+
+Spurs:
+  • Spike spur
+
+Plates:
+  • Thin plates (full segments)
+
+Texture:
+  • Semi-smooth texture
+
+Build:
+  • Athletic build
+  • Average height
+
+NEGATIVE TRAITS
+─────────────────────────────────────────────────────────────────────────────
+Horns:
+  • Antler horns
+  • Ringed horns
+  • Layered horns
+
+Frills:
+  • Solid frill
+  • Feather frill
+  • Fin frill
+
+Spurs:
+  • No spurs
+
+Plates:
+  • Medium plates (full segments)
+  • Thick plates (full segments)
+  • Body plates
+  • Plated horns
+
+Texture:
+  • Semi-rough texture
+  • Rough texture
+
+Tongue:
+  • Sporked tongue
+  • Forked tongue
+  • Round tongue
+
+Build:
+  • Strong build
+  • Above-average height
+
+Special Traits:
+  • Whiskers
+  • Tusks
+  • Barbels
+
+NON-PERMITTED TRAITS
+─────────────────────────────────────────────────────────────────────────────
+  • Fishscale plates
+  • Webbed paws
+
+
+█████████████████████████████████████████████████████████████████████████████
+EARTH DRAGONS
+█████████████████████████████████████████████████████████████████████████████
+
+STRONG TRAITS
+─────────────────────────────────────────────────────────────────────────────
+Horns:
+  • Curved horns
+  • Branched horns
+  • Thorned horns
+  • Antler horns
+  • Ringed horns
+  • Layered horns
+  • Cragged horns
+
+Frills:
+  • No frills
+  • Mimicry frill
+
+Spurs:
+  • Horn-matching spur
+  • Spike spur
+  • Mimicry spur
+
+Texture:
+  • Semi-rough texture
+  • Rough texture
+
+Tongue:
+  • Round tongue
+
+Plates:
+  • Medium plates (full segments)
+  • Thick plates (full segments)
+  • Body plates
+  • Plated horns
+
+Special Traits:
+  • Tusks
+
+Build:
+  • Average build
+  • Athletic build
+  • Strong build
+  • Average height
+  • Above-average height
+
+WEAK TRAITS
+─────────────────────────────────────────────────────────────────────────────
+Horns:
+  • Straight horns
+  • Jagged horns
+  • Angled horns
+
+Frills:
+  • Fur frill
+  • Solid frill
+  • Feather frill
+  • Sail frill
+  • Bristle frill
+  • Fin frill
+
+Spurs:
+  • No spurs
+  • Blade spur
+
+Plates:
+  • Thin plates (no segments)
+  • Thin plates (few segments)
+  • Thin plates (full segments)
+
+Texture:
+  • Smooth texture
+  • Semi-smooth texture
+
+Build:
+  • Sleek build
+  • Below-average height
+
+Tongue:
+  • Sporked tongue
+  • Forked tongue
+  • Sharp tongue
+  • Diamond tongue
+
+Special Traits:
+  • Whiskers
+  • Barbels
+
+NON-PERMITTED TRAITS
+─────────────────────────────────────────────────────────────────────────────
+  • Fishscale plates
+  • Webbed paws
+
+
+█████████████████████████████████████████████████████████████████████████████
+WIND DRAGONS
+█████████████████████████████████████████████████████████████████████████████
+
+STRONG TRAITS
+─────────────────────────────────────────────────────────────────────────────
+Horns:
+  • Straight horns
+  • Curved horns
+  • Branched horns
+
+Frills:
+  • Feather frill
+  • Mimicry frill
+
+Spurs:
+  • Horn-matching spur
+  • Spike spur
+  • Mimicry spur
+
+Texture:
+  • Smooth texture
+
+Tongue:
+  • Forked tongue
+  • Round tongue
+
+Plates:
+  • Thin plates (no segments)
+  • Thin plates (few segments)
+
+Special Traits:
+  • Whiskers
+
+Build:
+  • Sleek build
+  • Below-average height
+  • Average height
+
+WEAK TRAITS
+─────────────────────────────────────────────────────────────────────────────
+Horns:
+  • Thorned horns
+
+Frills:
+  • Solid frill
+  • Fur frill
+
+Spurs:
+  • Blade spur
+
+Plates:
+  • Thin plates (full segments)
+
+Texture:
+  • Semi-smooth texture
+
+Build:
+  • Average build
+  • Athletic build
+
+NEGATIVE TRAITS
+─────────────────────────────────────────────────────────────────────────────
+Horns:
+  • Jagged horns
+  • Angled horns
+  • Antler horns
+  • Ringed horns
+  • Layered horns
+
+Frills:
+  • Sail frill
+  • Bristle frill
+  • Fin frill
+  • No frills
+
+Spurs:
+  • No spurs
+
+Plates:
+  • Medium plates (full segments)
+  • Thick plates (full segments)
+  • Body plates
+  • Plated horns
+
+Texture:
+  • Semi-rough texture
+  • Rough texture
+
+Tongue:
+  • Sporked tongue
+  • Sharp tongue
+  • Diamond tongue
+
+Build:
+  • Strong build
+  • Above-average height
+
+Special Traits:
+  • Tusks
+  • Barbels
+
+NON-PERMITTED TRAITS
+─────────────────────────────────────────────────────────────────────────────
+  • Fishscale plates
+  • Cragged horns
+  • Webbed paws
+
+
+█████████████████████████████████████████████████████████████████████████████
+WATER DRAGONS
+█████████████████████████████████████████████████████████████████████████████
+
+STRONG TRAITS
+─────────────────────────────────────────────────────────────────────────────
+Horns:
+  • Straight horns
+  • Curved horns
+  • Branched horns
+
+Frills:
+  • Fin frill
+  • Sail frill
+  • Mimicry frill
+
+Spurs:
+  • Horn-matching spur
+  • Spike spur
+  • Mimicry spur
+
+Texture:
+  • Smooth texture
+
+Tongue:
+  • Sporked tongue
+  • Sharp tongue
+  • Diamond tongue
+
+Plates:
+  • Thin plates (no segments)
+  • Thin plates (few segments)
+  • Fishscale plates
+
+Special Traits:
+  • Barbels
+  • Webbed paws
+
+Build:
+  • Sleek build
+  • Average build
+  • Below-average height
+
+WEAK TRAITS
+─────────────────────────────────────────────────────────────────────────────
+Frills:
+  • Bristle frill
+  • Solid frill
+
+Spurs:
+  • No spurs
+
+Plates:
+  • Thin plates (full segments)
+
+Texture:
+  • Semi-smooth texture
+
+Build:
+  • Athletic build
+  • Average height
+
+NEGATIVE TRAITS
+─────────────────────────────────────────────────────────────────────────────
+Horns:
+  • Jagged horns
+  • Angled horns
+  • Antler horns
+  • Ringed horns
+  • Layered horns
+  • Thorned horns
+
+Frills:
+  • Fur frill
+  • Feather frill
+  • No frills
+
+Spurs:
+  • Blade spur
+
+Plates:
+  • Medium plates (full segments)
+  • Thick plates (full segments)
+  • Body plates
+  • Plated horns
+
+Texture:
+  • Semi-rough texture
+  • Rough texture
+
+Tongue:
+  • Forked tongue
+  • Round tongue
+
+Build:
+  • Strong build
+  • Above-average height
+
+Special Traits:
+  • Tusks
+  • Whiskers
+
+NON-PERMITTED TRAITS
+─────────────────────────────────────────────────────────────────────────────
+  • Cragged horns
+
+
+═══════════════════════════════════════════════════════════════════════════════
+NOTES FOR GENERATOR IMPLEMENTATION:
+═══════════════════════════════════════════════════════════════════════════════
+
+ALGORITHM SUGGESTIONS:
+1. Select element first
+2. Always assign a Strong color theme
+3. Heavily weight selection toward Strong traits (70-80% probability)
+4. Allow some Weak traits (15-25% probability) 
+5. Rarely use Negative traits (5% probability, only when Strong threshold met)
+6. Never select Non-Permitted traits for that element
+7. Validate against Recognition Rule minimums before finalizing
+8. Track Strong trait count to determine if exceptions apply
+
+VALIDATION CHECKS:
+- Ensure Primary ≥ 2/3 Strong
+- Check Secondary exceptions before requiring 1/2
+- Check Tertiary exceptions before requiring 1/2  
+- Verify Minor trait requirements based on other scores
+- Block Negative Special Traits unless Primary/Secondary thresholds met
+
+OUTPUT FORMAT SUGGESTIONS:
+- Display element prominently
+- List all selected traits with their strength indicators
+- Show validation score (e.g., "Primary: 3/3 ✓, Secondary: 2/2 ✓")
+- Include lore flavor text about lineage purity based on trait mix
+- Optionally display which image folders to reference for visual generation

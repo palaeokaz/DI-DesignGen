@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dragon Trait Generator — Destiny Intertwined</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- HEADER                                                     -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <header>
+        <h1>Destiny Intertwined</h1>
+        <p class="subtitle">Dragon Trait Generator</p>
+        <p class="disclaimer">This is a guide based on in-progress design documentation and is subject to change as the final dragon design guide is developed.</p>
+    </header>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- CONTROLS                                                   -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <section class="controls">
+        <div class="control-row">
+            <label for="element-select">Element:</label>
+            <select id="element-select">
+                <option value="random">Random</option>
+                <option value="Fire">Fire</option>
+                <option value="Electricity">Electricity</option>
+                <option value="Ice">Ice</option>
+                <option value="Earth">Earth</option>
+                <option value="Wind">Wind</option>
+                <option value="Water">Water</option>
+            </select>
+            <button id="generate-btn" onclick="onGenerate()">Generate Dragon</button>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- RESULT AREA                                                -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <main id="result" class="result hidden">
+
+        <!-- Element badge -->
+        <div id="element-badge" class="element-badge">
+            <span id="element-icon" class="element-icon"></span>
+            <span id="element-name" class="element-name"></span>
+        </div>
+
+        <!-- Lineage flavor text -->
+        <p id="lineage-text" class="lineage-text"></p>
+
+        <!-- Validation scoreboard -->
+        <div id="scoreboard" class="scoreboard"></div>
+
+        <!-- Trait cards grid -->
+        <div id="traits-grid" class="traits-grid"></div>
+    </main>
+
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <!-- FOOTER                                                     -->
+    <!-- ═══════════════════════════════════════════════════════════ -->
+    <footer>
+        <p>Developed by Kaz as a fan-made tool inspired by the <a href="https://www.destinyintertwined.com/" target="_blank" rel="noopener noreferrer">Destiny Intertwined</a> universe. Destiny Intertwined and its visual assets are owned by <a href="https://www.deviantart.com/dragonoficeandfire" target="_blank" rel="noopener noreferrer">DragonOfIceAndFire</a>.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="data.js"></script>
+    <script src="generator.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
